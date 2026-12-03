@@ -4,6 +4,11 @@
 
 - Whenever the CV changes, update the date in its top-right corner to the current month and year.
 
+## Author ordering
+
+- List coauthors alphabetically by surname in the CV, website, and website BibTeX entries.
+- File McHenry under H, placing him before Iacoviello.
+
 ## Research-project classification
 
 - Keep `cv_immo.tex` and `index.html` consistent about which projects are working papers and which are work in progress.
